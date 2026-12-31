@@ -1,0 +1,45 @@
+# Local environment and private configuration
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.env
+.env.*
+!.env.example
+private/
+.local/
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.har
+tv-sign.json
+response.json
+cookies.txt
+*.log
+*.pcap
+*.pcapng
+*.sock
+*.pid
+
+# Reproducible output and dependency caches
+target/
+dist/
+node_modules/
+__pycache__/
+*.py[cod]
+*.fpk
+*.AppImage
+*.tsbuildinfo
+.zig-cache/
+zig-out/
+/vendor/
+/screenshots/
+
+# Project-specific local data
+/library/
+/media/
